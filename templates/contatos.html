@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="projects-header">
+    <div class="projects-header-content">
+        <h1>Contate-me</h1>
+        <a href="{{ url_for('home') }}" class="btn btn-outline">Voltar</a>
+    </div>
+</header>
+
+<section class="cards">
+
+    <!-- EMAIL -->
+    <div class="card">
+        <h3>📧 Email</h3>
+        <p>
+            <a href="mailto:hylex.2009@gmail.com" class="contact-link">
+                hylex.2009@gmail.com
+            </a>
+        </p>
+    </div>
+
+    <!-- GITHUB -->
+    <div class="card">
+        <h3>🐙 GitHub</h3>
+        <p>
+            <a href="https://github.com/satwrxz" target="_blank" class="contact-link">
+                github.com/satwrxz
+            </a>
+        </p>
+    </div>
+
+</section>
+
+</body>
+</html>

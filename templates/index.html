@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio | Seu Nome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+    <h1>Seu Nome</h1>
+    <p>Adolescente focado em aprender e evoluir no desenvolvimento web</p>
+
+    <div class="buttons">
+        <a href="{{ url_for('projetos') }}" class="btn">Ver Projetos</a>
+        <a href="{{ url_for('contato') }}" class="btn btn-outline">Contate-me</a>
+    </div>
+</header>
+
+<!-- INTRO / SOBRE -->
+<section class="cards">
+    <div class="card">
+        <h3>👋 Quem sou eu</h3>
+        <p>
+            Sou um adolescente focado em aprender cada vez mais,
+            explorando tecnologia, programação e desenvolvimento web.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🎯 Objetivo</h3>
+        <p>
+            Meu objetivo é me tornar um desenvolvedor web competente,
+            criando projetos interessantes e contribuindo para a comunidade.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💻 O que estou aprendendo</h3>
+        <p>
+            (Ex: Python, Flask, HTML, CSS, lógica de programação, etc.)
+        </p>
+    </div>
+</section>
+
+<!-- BLOCO EXTRA -->
+<section class="cards">
+    <div class="card">
+        <h3>🚀 Próximos passos</h3>
+        <p>
+            Continuar aprendendo, praticando e criando projetos para
+            evoluir minhas habilidades e alcançar meus objetivos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🛠 Ferramentas</h3>
+        <p>
+            (VS Code, Git, GitHub, Windows, etc.)
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>📚 Interesses</h3>
+        <p>
+            Tecnologia, programação, jogos, design, automação, etc.
+        </p>
+    </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="cards">
+    <div class="card">
+        <h3>📂 Projetos</h3>
+        <p>
+            Veja alguns projetos que estou desenvolvendo para praticar
+            e evoluir minhas habilidades.
+        </p>
+        <a href="{{ url_for('projetos') }}" class="btn">Ir para projetos</a>
+    </div>
+
+    <div class="card">
+        <h3>📬 Vamos conversar?</h3>
+        <p>
+            Se quiser entrar em contato, trocar ideias ou acompanhar meu
+            aprendizado, é só clicar abaixo.
+        </p>
+        <a href="{{ url_for('contato') }}" class="btn btn-outline">Contate-me</a>
+    </div>
+</section>
+
+</body>
+</html>

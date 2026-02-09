@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meus Projetos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="projects-header">
+    <div class="projects-header-content">
+        <h1>Meus Projetos</h1>
+        <a href="{{ url_for('home') }}" class="btn btn-outline">Voltar</a>
+    </div>
+</header>
+
+<section class="cards">
+
+    <!-- PROJETO 1 -->
+    <div class="card project-card">
+        <img src="{{ url_for('static', filename='projeto1.png') }}" alt="Projeto 1">
+
+        <h3>Projeto 1</h3>
+        <p>
+            Um simulador criado no roblox, que foi desenvolvido por vários meses atraves de um grupo
+        </p>
+
+        <a href="https://www.roblox.com/games/86720770656983/Senac-Serra" target="_blank" class="btn">
+            Ver projeto
+        </a>
+    </div>
+
+    <!-- PROJETO 2 -->
+    <div class="card project-card">
+        <img src="{{ url_for('static', filename='projeto2.jpg') }}" alt="Projeto 2">
+
+        <h3>Projeto 2</h3>
+        <p>
+            Um projeto de um jogo feito de uma biblioteca do Python chamada kyvy para o desenvolvimento de um projeto de curso
+        </p>
+
+       
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>
